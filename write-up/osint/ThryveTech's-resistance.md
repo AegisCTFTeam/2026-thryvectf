@@ -1,8 +1,8 @@
 - solved by @YeonHo0718
 
-- [images](../../images/ThryveTech-1.md)
+- [images](../../images/ThryveTech-1.jpg)
 
-- [images](../../images/ThryveTech-2.md)
+- [images](../../images/ThryveTech-2.jpg)
 
 해당 이미지를 확인해보면 
 
@@ -23,10 +23,10 @@ ThryveTech:
 https://discord.gg/kCdvwVMZWX
 ```
 
-- [images](../../images/ThryveTech-3.md)
+- [images](../../images/ThryveTech-3.jpg)
 
 https://ctf.thryvectf.org/2LkuPiEPUpQqE112zK2WL1PMb
 
-- [images](../../images/ThryveTech-4.md)
+- [images](../../images/ThryveTech-4.jpg)
 
 - Flag: `Thryve{f8b9f764e48829ffea56e5bc463286c8}`
