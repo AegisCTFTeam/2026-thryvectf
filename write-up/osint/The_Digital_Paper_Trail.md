@@ -295,8 +295,6 @@ MefQLtZxyrgkFFYw2J6CtFWyk5O5kKyk9hThd9A7mhdrGMRgwbNOJkfk5j2nbAWdFUbVkIh9QRq4/7EX
 
 복호화 키는 제작자의 Discord 계정에서 "Note" 부분 또는 자기소개(bio)에서 찾을 수 있습니다.
 
-![노트와 자기소개에 "dark_archive"가 적힌 D4rkBunny의 Discord 프로필](../../images/05-discord-profile.jpg)
-
 의도된 디코딩/복호화 과정을 따르면 마지막으로 남은 조각이 드러납니다.
 
 ```text
