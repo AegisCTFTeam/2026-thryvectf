@@ -28,7 +28,7 @@
 
 첫 번째 증거는 계정 신청서(Account Request Form)입니다.
 
-![계정 신청서](images/01-account-request-form.jpg)
+![계정 신청서](../../images/01-account-request-form.jpg)
 
 신청서의 개인정보는 대부분 흐리게 처리되어 있어 유용한 정보를 바로 추출하기 어렵습니다.
 
@@ -86,7 +86,7 @@ Thryve{d.4rkbunny_??????_????????????_??????????????}
 
 **Instagram 게시물 조사하기**
 
-![Instagram 게시물: 손글씨가 적힌 노트가 놓인 커피 테이블](images/02-instagram-post.jpg)
+![Instagram 게시물: 손글씨가 적힌 노트가 놓인 커피 테이블](../../images/02-instagram-post.jpg)
 
 Instagram 게시물 중 하나에 노트가 놓인 커피 테이블이 나옵니다.
 
@@ -154,7 +154,7 @@ Thryve{d.4rkbunny_??????_folded_twice_??????????????}
 
 스토리에는 다음 내용이 담긴 터미널 형태의 화면이 표시됩니다.
 
-![Instagram 스토리: 플래그 일부가 보이는 터미널 형태의 화면](images/03-instagram-story.jpg)
+![Instagram 스토리: 플래그 일부가 보이는 터미널 형태의 화면](../../images/03-instagram-story.jpg)
 
 ```text
 /root/D4rkBunny/secret.txt
@@ -210,7 +210,7 @@ keep looking
 
 이 시점에서 다음 신원을 확인했습니다.
 
-![인코딩된 문자열이 포함된 d.4rkbunny의 X / Twitter 게시물](images/04-x-post.png)
+![인코딩된 문자열이 포함된 d.4rkbunny의 X / Twitter 게시물](../../images/04-x-post.png)
 
 ```text
 D4rkBunny
@@ -295,7 +295,7 @@ MefQLtZxyrgkFFYw2J6CtFWyk5O5kKyk9hThd9A7mhdrGMRgwbNOJkfk5j2nbAWdFUbVkIh9QRq4/7EX
 
 복호화 키는 제작자의 Discord 계정에서 "Note" 부분 또는 자기소개(bio)에서 찾을 수 있습니다.
 
-![노트와 자기소개에 "dark_archive"가 적힌 D4rkBunny의 Discord 프로필](images/05-discord-profile.jpg)
+![노트와 자기소개에 "dark_archive"가 적힌 D4rkBunny의 Discord 프로필](../../images/05-discord-profile.jpg)
 
 의도된 디코딩/복호화 과정을 따르면 마지막으로 남은 조각이 드러납니다.
 
