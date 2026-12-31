@@ -12,9 +12,9 @@ api key base64 디코딩을 해볼 수 있다.
 
 여기서 u/Ok-Huckleberry7930 를 얻었고
 
-레딧 유저로 추정된다. ![link](https://www.reddit.com/user/Ok-Huckleberry7930/)에서 확인할 수 있다. 
+레딧 유저로 추정된다. [link](https://www.reddit.com/user/Ok-Huckleberry7930/)에서 확인할 수 있다. 
 
-![brainfuck](https://copy.sh/brainfuck/) 와 같은 사이트를 활용해 하단 난독화를 해독한다.
+[brainfuck](https://copy.sh/brainfuck/) 와 같은 사이트를 활용해 하단 난독화를 해독한다.
 - ![images](../../images/ThryveTech-3.jpg)
 ```
 Join my secret community to overthrow 
